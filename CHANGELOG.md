@@ -2,6 +2,15 @@
 
 All notable changes to this project are documented here. Releases and this changelog are managed by [Release Please](https://github.com/googleapis/release-please).
 
+## [7.7.6](https://github.com/mastermunj/to-words/compare/v7.7.5...v7.7.6) (2026-12-27)
+
+
+### Bug Fixes
+
+* **fi-FI:** write compound numbers as one word (Kolmekymmentäviisi) ([#2609](https://github.com/mastermunj/to-words/issues/2609)) ([ec49744](https://github.com/mastermunj/to-words/commit/ec49744a03aa0f148ea8f859a381d973ab86ae14))
+* **hu-HU:** write compound numbers as one word, with hyphens above 2000 (Kétezer-Egy) ([#2610](https://github.com/mastermunj/to-words/issues/2610)) ([7415692](https://github.com/mastermunj/to-words/commit/741569252120e009803f9c29c9db28d531ea41f8))
+* **nl:** keep "een" inside a multiplier in ordinals (Honderdeenduizendste) ([#2613](https://github.com/mastermunj/to-words/issues/2613)) ([00edd8f](https://github.com/mastermunj/to-words/commit/00edd8f08da5b9fadd9c36befe653832689a56f5))
+
 ## [7.7.5](https://github.com/mastermunj/to-words/compare/v7.7.4...v7.7.5) (2026-12-22)
 
 
